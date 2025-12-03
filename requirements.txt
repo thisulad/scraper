@@ -1,0 +1,7 @@
+telethon
+websockets
+motor
+pymongo
+dnspython
+certifi
+aiohttp
